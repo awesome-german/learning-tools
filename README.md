@@ -85,6 +85,7 @@
 - [LingQ](https://www.lingq.com/) - Learn through reading and listening to authentic content.
 - [Deutsche Welle Learn German](https://learngerman.dw.com/) - Free comprehensive German courses from A1 to C2.
 - [Seedlang](https://seedlang.com/) - Learn German through news articles.
+- [ShadowSub](https://shadowsub.com/shadowing/german) - Shadowing and dictation on any German YouTube video or podcast, line by line, for self-learners; free in the browser with an optional paid plan.
 
 ### Desktop Apps
 
