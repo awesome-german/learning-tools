@@ -162,6 +162,7 @@
 - [Olly Richards' German Short Stories](https://www.storylearning.com/) - Stories designed for learners.
 - [André Klein's Learn German with Stories](https://learnoutlive.com/) - Dino Lernt Deutsch series.
 - [German Graded Readers](https://www.easyreaders.eu/) - Simplified classic literature.
+- [Beeblio](https://beebl.io/) - Generates short stories, dialogues and articles from words you already know, with inline translations, audio, and spaced repetition; paste your own text to grade or simplify it. Free with daily limits; paid Plus. Web, iOS, Android.
 
 ### News Sites
 
