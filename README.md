@@ -85,6 +85,7 @@
 - [LingQ](https://www.lingq.com/) - Learn through reading and listening to authentic content.
 - [Deutsche Welle Learn German](https://learngerman.dw.com/) - Free comprehensive German courses from A1 to C2.
 - [Seedlang](https://seedlang.com/) - Learn German through news articles.
+- [Spoklin](https://spoklin.com/) — Interactive German-only course with audio lessons and spaced-repetition vocabulary; interface in English, Arabic, French, Spanish and Turkish. Free first lesson without signup; subscription after the current free period.
 
 ### Desktop Apps
 
