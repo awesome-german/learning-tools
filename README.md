@@ -143,6 +143,7 @@
 - [Quizlet](https://quizlet.com/) - Digital flashcards and study sets.
 - [Memrise](https://www.memrise.com/) - Mnemonic vocabulary learning.
 - [VocApp](https://www.vocapp.com/) - Flashcard app with pronunciation.
+- [Verba: Vocabulary Widget](https://verbavocab.com/) - iPhone app that shows words with their meaning and an example on the Lock Screen, for beginners to advanced learners (German is part of the paid version).
 
 ### Word Lists
 
