@@ -128,6 +128,7 @@
 - [Schubert-Verlag](https://www.schubert-verlag.de/aufgaben/) - Free online exercises for all levels.
 - [Deutschakademie Grammar Trainer](https://www.deutschakademie.de/online-deutschkurs/) - Over 20,000 grammar exercises.
 - [Lingolia German Grammar](https://deutsch.lingolia.com/) - Grammar explanations and exercises.
+- [Der Die Das Trainer](https://derdiedas-trainer.de) - Practice German articles der/die/das with Goethe A1–B1 nouns or your own word lists, with dictation and tense drills, on the web, iOS, and Android; article training is free, with a paid Pro plan.
 
 ### Grammar Videos
 
