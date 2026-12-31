@@ -307,6 +307,7 @@
 - [Goethe Practice Materials](https://www.goethe.de/en/spr/kup/prf.html) - Official practice tests.
 - [TestDaF Practice](https://www.testdaf.de/) - Sample tests and preparation materials.
 - [DeutschAkademie Test](https://www.deutschakademie.de/online-german-course/) - Online level test.
+- [B1.coach](https://b1.coach/) - Practice tests for learners taking the DTZ (A2-B1), the language exam of the German integration course; listening and reading are free, AI feedback on speaking and writing is paid after four free exercises.
 
 ### Test Preparation
 
